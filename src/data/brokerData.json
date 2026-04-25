@@ -1,0 +1,252 @@
+{
+  "lastUpdated": "2026-04-24",
+  "disclaimer": "Broker offers are simulated for demo purposes. Real offers subject to negotiation.",
+  "brokers": [
+    {
+      "id": "coastal_agri",
+      "name": "Coastal Agri Ltd",
+      "location": "Mombasa, Likoni",
+      "phone": "+254 712 345 678",
+      "rating": 4.5,
+      "verified": true
+    },
+    {
+      "id": "pwani_buyers",
+      "name": "Pwani Buyers Co-op",
+      "location": "Kilifi Town",
+      "phone": "+254 722 876 543",
+      "rating": 4.2,
+      "verified": true
+    },
+    {
+      "id": "bahari_traders",
+      "name": "Bahari Traders",
+      "location": "Malindi",
+      "phone": "+254 733 001 122",
+      "rating": 3.8,
+      "verified": false
+    },
+    {
+      "id": "mkoba_merchants",
+      "name": "Mkoba Merchants",
+      "location": "Kwale",
+      "phone": "+254 700 445 566",
+      "rating": 4.0,
+      "verified": true
+    },
+    {
+      "id": "savanna_trade",
+      "name": "Savanna Trade House",
+      "location": "Mombasa, Tudor",
+      "phone": "+254 745 223 344",
+      "rating": 3.5,
+      "verified": false
+    }
+  ],
+  "offers": [
+    {
+      "productId": "coffee",
+      "productName": "Coffee",
+      "marketPrice": 294.9,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 285.0, "unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 278.0, "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 270.0, "unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 280.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 265.0, "unit": "per unit", "minQuantity": 10,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "corn",
+      "productName": "Corn",
+      "marketPrice": 455.0,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 440.0, "unit": "per unit", "minQuantity": 100, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 445.0, "unit": "per unit", "minQuantity": 80,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 430.0, "unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 448.0, "unit": "per unit", "minQuantity": 60,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 425.0, "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "rice",
+      "productName": "Rice",
+      "marketPrice": 10.8,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 10.2,  "unit": "per unit", "minQuantity": 200, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 10.5,  "unit": "per unit", "minQuantity": 150, "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 9.9,   "unit": "per unit", "minQuantity": 100, "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 10.3,  "unit": "per unit", "minQuantity": 120, "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 9.7,   "unit": "per unit", "minQuantity": 80,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "wheat",
+      "productName": "Wheat",
+      "marketPrice": 608.25,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 590.0, "unit": "per unit", "minQuantity": 100, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 598.0, "unit": "per unit", "minQuantity": 80,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 580.0, "unit": "per unit", "minQuantity": 60,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 595.0, "unit": "per unit", "minQuantity": 70,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 575.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "sugar",
+      "productName": "Sugar",
+      "marketPrice": 14.11,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 13.5,  "unit": "per unit", "minQuantity": 500, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 13.8,  "unit": "per unit", "minQuantity": 300, "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 13.2,  "unit": "per unit", "minQuantity": 200, "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 13.6,  "unit": "per unit", "minQuantity": 250, "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 13.0,  "unit": "per unit", "minQuantity": 100, "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "soybeans",
+      "productName": "Soybeans",
+      "marketPrice": 1163.75,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 1130.0,"unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 1140.0,"unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 1110.0,"unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 1135.0,"unit": "per unit", "minQuantity": 35,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 1100.0,"unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "cotton",
+      "productName": "Cotton",
+      "marketPrice": 79.36,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 76.5,  "unit": "per unit", "minQuantity": 80,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 77.8,  "unit": "per unit", "minQuantity": 60,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 75.0,  "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 77.0,  "unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 74.0,  "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "cocoa",
+      "productName": "Cocoa",
+      "marketPrice": 3431.0,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 3350.0,"unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 3380.0,"unit": "per unit", "minQuantity": 15,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 3300.0,"unit": "per unit", "minQuantity": 10,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 3360.0,"unit": "per unit", "minQuantity": 12,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 3280.0,"unit": "per unit", "minQuantity": 8,   "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "palm_oil",
+      "productName": "Palm Oil",
+      "marketPrice": 4597.0,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 4480.0,"unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 4510.0,"unit": "per unit", "minQuantity": 15,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 4420.0,"unit": "per unit", "minQuantity": 10,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 4495.0,"unit": "per unit", "minQuantity": 12,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 4400.0,"unit": "per unit", "minQuantity": 8,   "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "milk",
+      "productName": "Milk",
+      "marketPrice": 16.84,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 16.2,  "unit": "per unit", "minQuantity": 300, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 16.5,  "unit": "per unit", "minQuantity": 200, "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 15.9,  "unit": "per unit", "minQuantity": 150, "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 16.3,  "unit": "per unit", "minQuantity": 180, "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 15.7,  "unit": "per unit", "minQuantity": 100, "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "rubber",
+      "productName": "Rubber",
+      "marketPrice": 210.2,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 203.0, "unit": "per unit", "minQuantity": 60,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 205.5, "unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 199.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 204.0, "unit": "per unit", "minQuantity": 45,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 197.0, "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "canola",
+      "productName": "Canola",
+      "marketPrice": 742.2,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 720.0, "unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 728.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 710.0, "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 725.0, "unit": "per unit", "minQuantity": 35,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 705.0, "unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "oat",
+      "productName": "Oat",
+      "marketPrice": 322.75,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 312.0, "unit": "per unit", "minQuantity": 80,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 315.0, "unit": "per unit", "minQuantity": 60,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 306.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 313.0, "unit": "per unit", "minQuantity": 50,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 303.0, "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "lumber",
+      "productName": "Lumber",
+      "marketPrice": 582.5,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 565.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 570.0, "unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 555.0, "unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 568.0, "unit": "per unit", "minQuantity": 25,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 550.0, "unit": "per unit", "minQuantity": 15,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "wool",
+      "productName": "Wool",
+      "marketPrice": 1895.0,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 1840.0,"unit": "per unit", "minQuantity": 30,  "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 1860.0,"unit": "per unit", "minQuantity": 25,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 1810.0,"unit": "per unit", "minQuantity": 20,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 1850.0,"unit": "per unit", "minQuantity": 22,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 1800.0,"unit": "per unit", "minQuantity": 15,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "orange_juice",
+      "productName": "Orange Juice",
+      "marketPrice": 162.0,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 155.0, "unit": "per unit", "minQuantity": 100, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 157.0, "unit": "per unit", "minQuantity": 80,  "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 150.0, "unit": "per unit", "minQuantity": 60,  "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 156.0, "unit": "per unit", "minQuantity": 70,  "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 148.0, "unit": "per unit", "minQuantity": 40,  "validUntil": "2026-04-27" }
+      ]
+    },
+    {
+      "productId": "cheese",
+      "productName": "Cheese",
+      "marketPrice": 1.7,
+      "offers": [
+        { "brokerId": "coastal_agri",   "brokerName": "Coastal Agri Ltd",     "offerPrice": 1.62,  "unit": "per unit", "minQuantity": 500, "validUntil": "2026-04-25" },
+        { "brokerId": "pwani_buyers",   "brokerName": "Pwani Buyers Co-op",   "offerPrice": 1.65,  "unit": "per unit", "minQuantity": 400, "validUntil": "2026-04-25" },
+        { "brokerId": "bahari_traders", "brokerName": "Bahari Traders",       "offerPrice": 1.58,  "unit": "per unit", "minQuantity": 300, "validUntil": "2026-04-26" },
+        { "brokerId": "mkoba_merchants","brokerName": "Mkoba Merchants",      "offerPrice": 1.63,  "unit": "per unit", "minQuantity": 350, "validUntil": "2026-04-25" },
+        { "brokerId": "savanna_trade",  "brokerName": "Savanna Trade House",  "offerPrice": 1.55,  "unit": "per unit", "minQuantity": 200, "validUntil": "2026-04-27" }
+      ]
+    }
+  ]
+}

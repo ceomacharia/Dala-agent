@@ -1,0 +1,262 @@
+{
+  "source": "Pwani Agricultural Market Data",
+  "date": "2026-04-24",
+  "disclaimer": "Prices sourced from commodity market records. Use as reference alongside local market checks.",
+  "products": [
+    {
+      "id": "wool",
+      "name": "Wool",
+      "price": 1895.0,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 0.0, "percent": 0.0 },
+        "month": { "percent": 0.0 },
+        "year": { "percent": 8.22 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "price": 608.25,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -2.5, "percent": -0.41 },
+        "month": { "percent": -0.41 },
+        "year": { "percent": 1.76 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "price": 14.11,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 0.22, "percent": 1.56 },
+        "month": { "percent": 1.58 },
+        "year": { "percent": -9.26 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "soybeans",
+      "name": "Soybeans",
+      "price": 1163.75,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 4.0, "percent": 0.34 },
+        "month": { "percent": 0.34 },
+        "year": { "percent": -0.68 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber",
+      "price": 210.2,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 1.0, "percent": 0.48 },
+        "month": { "percent": 0.48 },
+        "year": { "percent": 8.57 }
+      },
+      "trend": "rising",
+      "signal": "wait"
+    },
+    {
+      "id": "rice",
+      "name": "Rice",
+      "price": 10.8,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -0.215, "percent": -1.99 },
+        "month": { "percent": -1.95 },
+        "year": { "percent": -1.59 }
+      },
+      "trend": "falling",
+      "signal": "sell_now"
+    },
+    {
+      "id": "palm_oil",
+      "name": "Palm Oil",
+      "price": 4597.0,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 18.0, "percent": 0.39 },
+        "month": { "percent": 0.39 },
+        "year": { "percent": 0.63 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "orange_juice",
+      "name": "Orange Juice",
+      "price": 162.0,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -5.8, "percent": -3.58 },
+        "month": { "percent": -3.46 },
+        "year": { "percent": -11.26 }
+      },
+      "trend": "falling",
+      "signal": "sell_now"
+    },
+    {
+      "id": "oat",
+      "name": "Oat",
+      "price": 322.75,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 2.25, "percent": 0.70 },
+        "month": { "percent": 0.70 },
+        "year": { "percent": -2.93 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "price": 16.84,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -0.01, "percent": -0.06 },
+        "month": { "percent": -0.06 },
+        "year": { "percent": 4.47 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "lumber",
+      "name": "Lumber",
+      "price": 582.5,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -1.0, "percent": -0.17 },
+        "month": { "percent": -0.17 },
+        "year": { "percent": -2.51 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "price": 79.36,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -0.09, "percent": -0.11 },
+        "month": { "percent": -0.11 },
+        "year": { "percent": 16.4 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "price": 455.0,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -0.5, "percent": -0.11 },
+        "month": { "percent": -0.11 },
+        "year": { "percent": -2.62 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "price": 294.9,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -5.45, "percent": -1.85 },
+        "month": { "percent": -1.81 },
+        "year": { "percent": -6.71 }
+      },
+      "trend": "falling",
+      "signal": "sell_now"
+    },
+    {
+      "id": "cocoa",
+      "name": "Cocoa",
+      "price": 3431.0,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": -27.0, "percent": -0.79 },
+        "month": { "percent": -0.78 },
+        "year": { "percent": 9.51 }
+      },
+      "trend": "rising",
+      "signal": "wait"
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "price": 1.7,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 0.026, "percent": 1.53 },
+        "month": { "percent": 1.55 },
+        "year": { "percent": -0.41 }
+      },
+      "trend": "stable",
+      "signal": "neutral"
+    },
+    {
+      "id": "canola",
+      "name": "Canola",
+      "price": 742.2,
+      "currency": "KES",
+      "unit": "per unit",
+      "lastUpdated": "2026-04-24",
+      "changes": {
+        "day": { "absolute": 3.0, "percent": 0.40 },
+        "month": { "percent": 0.41 },
+        "year": { "percent": 2.06 }
+      },
+      "trend": "rising",
+      "signal": "wait"
+    }
+  ]
+}

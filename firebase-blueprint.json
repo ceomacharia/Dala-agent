@@ -1,0 +1,74 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Market data for a commodity",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "marketPrice": { "type": "number" },
+        "dayChange": { "type": "number" },
+        "dayChangePercent": { "type": "number" },
+        "monthChangePercent": { "type": "number" },
+        "yearChangePercent": { "type": "number" },
+        "lastUpdated": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "marketPrice"]
+    },
+    "Offer": {
+      "title": "Offer",
+      "description": "A broker's offer for a product",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string" },
+        "brokerId": { "type": "string" },
+        "brokerName": { "type": "string" },
+        "price": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "brokerId", "price"]
+    },
+    "User": {
+      "title": "User",
+      "description": "User profile with role",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string", "enum": ["farmer", "broker"] },
+        "displayName": { "type": "string" }
+      },
+      "required": ["uid", "role"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "A message in the assistant chat",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "text": { "type": "string" },
+        "role": { "type": "string", "enum": ["user", "model"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "text", "role"]
+    }
+  },
+  "firestore": {
+    "products/{productId}": {
+      "schema": "Product",
+      "description": "Current market data for products"
+    },
+    "offers/{offerId}": {
+      "schema": "Offer",
+      "description": "Brokers submissions"
+    },
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profile data"
+    },
+    "users/{userId}/history/{messageId}": {
+      "schema": "ChatMessage",
+      "description": "Chat history for a farmer"
+    }
+  }
+}

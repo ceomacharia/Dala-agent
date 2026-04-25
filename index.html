@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dala Assistant - Farmers Marketplace</title>
+    <script>
+      // Aggressive safeguard for fetch in environments where it's a read-only getter (like some iFrames)
+      (function() {
+        function safeguard(obj, prop) {
+          try {
+            var desc = Object.getOwnPropertyDescriptor(obj, prop);
+            if (desc && (desc.get || !desc.writable)) {
+              if (desc.configurable) {
+                var original = obj[prop];
+                Object.defineProperty(obj, prop, {
+                  value: original,
+                  writable: true,
+                  configurable: true,
+                  enumerable: true
+                });
+                console.log('Successfully made ' + prop + ' writable on ', obj);
+              } else {
+                console.warn(prop + ' is not configurable on ', obj, '. Assignments will fail.');
+              }
+            }
+          } catch (e) {
+            console.error('Error in ' + prop + ' safeguard:', e);
+          }
+        }
+
+        safeguard(window, 'fetch');
+        if (typeof globalThis !== 'undefined') {
+          safeguard(globalThis, 'fetch');
+        }
+
+        // Prevent formdata-polyfill from trying to patch fetch by making it think FormData is modern enough
+        try {
+          if (typeof window.FormData !== 'undefined' && !window.FormData.prototype.keys) {
+            window.FormData.prototype.keys = function* () {
+              // Minimal dummy iterator if missing to prevent polyfill side-effects
+              console.warn('FormData.prototype.keys was missing; added dummy.');
+            };
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

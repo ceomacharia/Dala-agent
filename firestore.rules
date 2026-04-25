@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isBroker() {
+      return isSignedIn() && 
+             exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'broker';
+    }
+
+    // Users
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if isSignedIn() && (resource == null || resource.data.uid == request.auth.uid);
+      allow create: if isSignedIn() && request.resource.data.uid == request.auth.uid && request.resource.data.role in ['farmer', 'broker'];
+      allow update: if isOwner(userId) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['displayName', 'role']);
+    }
+
+    // Products
+    match /products/{productId} {
+      allow get, list: if isSignedIn();
+      // Only system/admin should update products, but for demo we can allow read-only to users
+    }
+
+    // Offers
+    match /offers/{offerId} {
+      allow get, list: if isSignedIn();
+      allow create: if isBroker() && request.resource.data.brokerId == request.auth.uid;
+      allow update: if isBroker() && resource.data.brokerId == request.auth.uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['price']);
+      allow delete: if isBroker() && resource.data.brokerId == request.auth.uid;
+    }
+
+    // Chat History
+    match /users/{userId}/history/{messageId} {
+      allow read, write: if isOwner(userId);
+    }
+  }
+}

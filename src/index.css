@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-glass-white: rgba(255, 255, 255, 0.05);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+  --color-accent-orange: #E47C35;
+  --color-dark-bg: #1a120b;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-dark-bg text-white overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass-white backdrop-blur-2xl border border-glass-border rounded-[32px] shadow-2xl;
+  }
+
+  .glass-button {
+    @apply bg-white/10 hover:bg-white/20 border border-white/10 text-white/80 transition-all active:scale-95;
+  }
+
+  .mesh-gradient {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    overflow: hidden;
+  }
+}
+
+.dala-bubble {
+  @apply bg-black/30 backdrop-blur-md p-4 rounded-2xl rounded-tl-none border border-white/5 max-w-[85%] text-white/80;
+}
+
+.user-bubble {
+  @apply bg-accent-orange/80 p-4 rounded-2xl rounded-tr-none shadow-lg max-w-[85%] self-end text-white;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
